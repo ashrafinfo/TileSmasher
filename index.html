@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (function() {
+        try {
+          var originalFetch = window.fetch;
+          if (originalFetch) {
+            var currentFetch = originalFetch;
+            Object.defineProperty(window, 'fetch', {
+              get: function() {
+                return currentFetch;
+              },
+              set: function(value) {
+                currentFetch = value;
+              },
+              configurable: true,
+              enumerable: true
+            });
+          }
+        } catch (e) {
+          console.warn("Failed to redefine window.fetch setter: ", e);
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verdant AI - Gardening Assistant</title>
+    <script type="module" crossorigin src="/TileSmasher/assets/index-Cc1DOYja.js"></script>
+    <link rel="stylesheet" crossorigin href="/TileSmasher/assets/index-DQs0av4X.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
+
