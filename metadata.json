@@ -1,0 +1,6 @@
+{
+  "name": "Tile Smasher Rush",
+  "description": "An intense hyper-casual arcade game where you shatter matching-color tiles, collect power-ups, avoid hazardous spiked obstacles, and unlock spectacular skins!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
